@@ -15,7 +15,7 @@ This project is designed to calculate student marks, percentage, and grade with 
 ## 🎥 Project Demo Video
 
 📺 Watch Video:  
-👉 https://youtube.com/shorts/phJy2WbXO4Q
+👉 https://www.youtube.com/shorts/R4UkGNsCrIk
 
 ---
 
