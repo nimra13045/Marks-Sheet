@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>result sheet</title>
+    <link rel="stylesheet" href="mark.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="fromsection">
+            <h2>Enter Your Details:</h2> 
+<form id="from">
+    <label for="student" id="one">StudentName</label>
+    <input type="text" name="name" id="studentName"placeholder="enter student name"required>
+    <label for="subject1">Math</label>
+    <input type="number" name="math" id="Math"placeholder="math's marks"required>
+     <label for="subject2">Science</label>
+       <input type="number" name="sci" id="Science"placeholder="Science marks"required>
+      <label for="subject3">Urdu</label>
+       <input type="number" name="sci" id="Urdu"placeholder="Urdu marks"required>
+       <label for="subject4">English</label>
+        <input type="number" name="sci" id="English"placeholder=" marks in english"required>
+        <label for="subject5">Islamiyat</label>
+         <input type="number" name="sci" id="Islamiyat"placeholder="Islamiyat marks"required>
+         <input type="submit" name="submit" id="submit">
+         <button id="reset">Reset From</button>
+          <button id="printbtn">Print Result</button>
+</form>
+</div>
+<div class="result" id="result">
+<h2>Result Sheet</h2>
+<p class="fillfrom" id="fill">Fill From To Recive Your Result Sheet</p>
+<p id="nameresult"></p>
+<p id="marksresult"></p>
+<p id="statusresult"></p>
+</div>
+<div class="history" id="history">
+    <h2>Result History</h2>
+    <!-- it acts as a datebase mean when i student get result sheet it store in our history like datebase -->
+</div>
+    
+    
+
+    </div>
+     <script src="mark.js"></script>
+</body>
+</html>
